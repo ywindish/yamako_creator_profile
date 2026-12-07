@@ -1,0 +1,59 @@
+.movie {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+}
+.movie iframe {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  padding-top: 0;
+}
+
+h1, h2, h3, h4 {
+  color: var(--accent)
+}
+
+ul {
+  padding-left: 1.5rem
+}
+
+summary {
+  color: var(--accent);
+}
+
+.mokuji ul {
+  font-size: 1.0rem;
+}
+
+.mokuji li {
+  list-style-type: circle;
+}
+
+/*  light theme (default) */
+:root {
+  --bg: #ffe09a;
+  --accent-bg: #fffaf5;
+  --text: #212121;
+  --text-light: #585858;
+  --border: #898EA4;
+  --accent: #ff4800;
+  --accent-hover: #1266e2;
+  --accent-text: var(--bg);
+  --code: #d81b60;
+  --preformatted: #444;
+  --marked: #ffdd33;
+  --disabled: #efefef;
+}
+
+/* dark theme */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light;
+  }
+}
